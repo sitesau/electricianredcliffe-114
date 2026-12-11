@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1181,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-114",
+  "project": "electrical-services-redcliffe-council-and-approvals-e1545e79f5a",
+  "parent_t1_ref": "electricianredcliffe-156",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe council and approvals",
+  "intended_url": "https://sitesau.github.io/electricianredcliffe-114/",
+  "tier": "T2",
+  "writeback_nonce": "aca676f5827ae4cc",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/electrical-services-redcliffe-before-you-start-cb70ed922f12be19/",
+      "anchor": "electrical services redcliffe before you start",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
